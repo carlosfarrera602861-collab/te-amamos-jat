@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Te amamos Jat </title>
+    <style>
+        /* Estilos CSS Base */
+        body {
+            background-color: #DDD6FF; 
+            color: #fff; /* Texto blanco */
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden; /* Evita el desplazamiento horizontal */
+        }
+
+        header {
+            padding: 40px 20px;
+        }
+
+        h1 {
+            color: gold; /* Título llamativo */
+            font-size: 3em;
+            margin-bottom: 5px;
+        }
+
+        p.subtitulo {
+            font-style: italic;
+            font-size: 1.2em;
+            margin-bottom: 60px;
+        }
+
+        /* Contenedor de los créditos con animación */
+        .creditos-contenedor {
+            background-color: #A684FF; 
+            height: 500px; /* Altura del área visible de los créditos */
+            overflow: hidden; /* Oculta el texto fuera del contenedor */
+            position: relative;
+            margin: 20px auto;
+            width: 80%;
+            max-width: 800px;
+            border: 1px solid #333; /* Borde sutil */
+        }
+
+        /* El texto real de los créditos */
+        .creditos-texto {
+            padding: 20px;
+            position: absolute;
+            width: 100%;
+            bottom: 0; /* Empieza desde abajo */
+            animation: subirCreditos 20s linear infinite; /* Animación de desplazamiento */
+        }
+
+        /* Estilos para los diferentes roles/nombres */
+        .rol {
+            font-size: 1.5em;
+            color: #ccc;
+            margin-top: 30px;
+            text-transform: uppercase;
+        }
+
+        .nombre {
+            font-size: 2em;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        /* Animación para que el texto suba */
+        @keyframes subirCreditos {
+            0% { transform: translateY(100%); opacity: 0; } /* Empieza fuera de la vista (abajo) */
+            5% { opacity: 1; }
+            95% { opacity: 1; }
+            100% { transform: translateY(-100%); opacity: 0; } /* Termina fuera de la vista (arriba) */
+        }
+        
+        /* Estilos para el nuevo mensaje personalizado */
+        .mensaje-personalizado {
+            padding: 50px 20px;
+            margin: 50px auto;
+            width: 80%;
+            max-width: 700px;
+            background-color: #FFCCD3; /* Un tono un poco más claro que el fondo */
+            border-left: 5px #4F39F6; /* Detalle de color */
+            text-align: left;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+
+        .mensaje-personalizado h2 {
+            color: #A3B3FF;
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .mensaje-personalizado p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .firma {
+            text-align: right;
+            font-style: italic;
+            margin-top: 30px;
+            color: #aaa;
+        }
+        
+        /* Sección de Galería de Imágenes */
+        .galeria {
+            padding: 50px 20px;
+            background-color #AD46FF;
+            margin-top: 50px;
+        }
+
+        .galeria h2 {
+            font-size: 2.5em;
+            color: gold;
+            margin-bottom: 30px;
+        }
+
+        .imagenes-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .imagen-item {
+            width: 250px; /* Tamaño fijo para las imágenes */
+            height: 180px;
+            background-color: #333; /* Fondo de las casillas */
+            border: 3px solid #555;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s;
+        }
+
+        .imagen-item:hover {
+            transform: scale(1.05); /* Efecto al pasar el mouse */
+        }
+
+        .imagen-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Asegura que la imagen cubra el área sin deformarse */
+        }
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 style="color: #0C0A09;">🌷 Te amamos jat 🌷</h1>
+        <p class="subtitulo" style="color: #0C0A09;">para mi libero favorita 💕</p>
+    </header>
+
+    <div class="creditos-contenedor">
+        <div class="creditos-texto">
+
+            <div class="rol" style="color: #0C0A09;">jat, eres increible</div>
+            <div class="rol" style="color: #0C0A09;">esperemos que la pases increible y te diviertas mucho este dia</div>
+           
+            <p style="color: #0C0A09;">mas que nada me ayudo Lau a hacer esto, espero y te guste 😋</p>
+
+            <div class="rol" style="color: #0C0A09;">personas que me ayudaron: </div>
+            <div class="nombre" style="color: #0C0A09;">Lau </div>
+            <div class="nombre" style="color: #0C0A09;">Profe Tomy</div>
+            <div class="nombre" style="color: #0C0A09;">....</div>
+          
+            <div class="nombre" style="color: #0C0A09;">te queremos mucho, nunca cambies</div>
+            
+            
+            <p style="font-size: 1.8em; color: #0C0A09;">felices 16 </p>
+            <p style="color: #0C0A09;">Dedicado con mucho cariño, bno pues ya lee todo lo demas 😝</p>
+            <p style="color: #0C0A09;">Atte: carlos 🦝</p>
+            
+            </div>
+    </div>
+    
+    <div class="mensaje-personalizado">
+        
+        <p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            Gael
+        </p>
+        <p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            Lau
+        </p><p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            Abi
+        </p><p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+           Ren
+        </p><p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+           Nat
+        </p><p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            Xime
+        </p><p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            zian
+        </p>
+        <p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            ...
+        </p><p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            ...
+        </p><p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            ...
+        </p><p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            ...
+        </p>
+        <p style="color: #0C0A09;">
+            **Querido/a [Nombre de la Persona]:**
+            Este proyecto no hubiera sido el mismo sin tu increíble energía y tu apoyo incondicional. 
+            Cada paso que dimos, tu guía fue una luz. Gracias por creer en mí y por ser mi roca. 
+            Espero que esta pequeña muestra de gratitud te alegre el día. ¡Te quiero mucho!
+        </p>
+        <p class="firma" style="color: #0C0A09;">
+            Con todo mi cariño,<br>
+            Carlos 
+        </p>
+    </div>
+    
+    <section class="galeria">
+        <h2 style="color: #0C0A09;">Gael</h2>
+        <div class="imagenes-grid">
+            <div class="imagen-item">
+                <img src="ruta/imagen1.jpg" alt="Descripción de la imagen 1">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen2.jpg" alt="Descripción de la imagen 2">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen3.jpg" alt="Descripción de la imagen 3">
+            </div><h2 style="color: #0C0A09;">Lau</h2>
+        <div class="imagenes-grid">
+            <div class="imagen-item">
+                <img src="ruta/imagen1.jpg" alt="Descripción de la imagen 1">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen2.jpg" alt="Descripción de la imagen 2">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen3.jpg" alt="Descripción de la imagen 3">
+            </div><h2 style="color: #0C0A09;">Abi</h2>
+        <div class="imagenes-grid">
+            <div class="imagen-item">
+                <img src="ruta/imagen1.jpg" alt="Descripción de la imagen 1">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen2.jpg" alt="Descripción de la imagen 2">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen3.jpg" alt="Descripción de la imagen 3">
+            </div></div><h2 style="color: #0C0A09;">Ren</h2>
+        <div class="imagenes-grid">
+            <div class="imagen-item">
+                <img src="ruta/imagen1.jpg" alt="Descripción de la imagen 1">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen2.jpg" alt="Descripción de la imagen 2">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen3.jpg" alt="Descripción de la imagen 3">
+            </div></div><h2 style="color: #0C0A09;">Nat</h2>
+        <div class="imagenes-grid">
+            <div class="imagen-item">
+                <img src="ruta/imagen1.jpg" alt="Descripción de la imagen 1">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen2.jpg" alt="Descripción de la imagen 2">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen3.jpg" alt="Descripción de la imagen 3">
+            </div>
+            </div><h2 style="color: #0C0A09;">Xime</h2>
+        <div class="imagenes-grid">
+            <div class="imagen-item">
+                <img src="ruta/imagen1.jpg" alt="Descripción de la imagen 1">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen2.jpg" alt="Descripción de la imagen 2">
+            </div>
+            <div class="imagen-item">
+                <img src="ruta/imagen3.jpg" alt="Descripción de la imagen 3">
+            </div>
+            </div>
+    </section>
+
+</body>
+</html>
+
+
